@@ -9,6 +9,22 @@
 <body>
 	<h1>My keyboards:</h1>
 	<img src="images/completeProto1.jpg" alt="keyboard" width="300">
+	<p> The first prototype </p> 
+	<img src="images/completeProto2.jpg" alt="keyboard fig .2" width="300">
+	<h3>How does it work?</h3>
+	<p>Instead of wiring every mechanical switch to a pin on a microcontroller, we can
+	 save space by wiring it in a matrix configuration.</p>
+	<img src="images/9x9.jpg" alt="9x9 matrix layout" width="300"</p>
+	<figcaption>*image credit baldengineer</figcaption>
+	<p>Similar to how chess moves are mapped out, when you press a switch it closes the circuit and 
+	sends a signal to the microcontroller where it can identify the row and column.</p>
+	<p> I then used QMK(quantum mechanical keyboard, a c based open-source 
+	firmware for microcontrollers) to define the matrix itself, and map the characters to the different values.</p>
+	<a href="files/keyboard.json">The matrix definition .json file</a><br>
+	<a href="files/keymap.c">The keymap .c file</a>
+
+	<p>Note the use of diodes in the schematic. Diodes are essential when making a keyboard for two main reasons:
+	preventing ghosting of switches, and allowing key-rollover(registering multiple key presses simultaneously.)</p>
   <script src="script.js"></script>
 </body>
 </html>
