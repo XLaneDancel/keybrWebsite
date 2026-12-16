@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Page Title</title>
+  <title>Projects</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -13,7 +13,8 @@
 	<img src="images/completeProto2.jpg" alt="keyboard fig .2" width="300">
 	<h3>How does it work?</h3>
 	<p>Instead of wiring every mechanical switch to a pin on a microcontroller, we can
-	 save space by wiring it in a matrix configuration.</p>
+	 save space by wiring it in a matrix configuration. As an example, my keyboard has 42 keys, comprised of 
+	4 rows and 12 columns. Instead of needing 42 pins for each key, I only used 16 pins in total.</p>
 	<img src="images/9x9.jpg" alt="9x9 matrix layout" width="300"</p>
 	<figcaption>*image credit baldengineer</figcaption>
 	<p>Similar to how chess moves are mapped out, when you press a switch it closes the circuit and 
@@ -25,6 +26,22 @@
 
 	<p>Note the use of diodes in the schematic. Diodes are essential when making a keyboard for two main reasons:
 	preventing ghosting of switches, and allowing key-rollover(registering multiple key presses simultaneously.)</p>
+	<h3>Components Used:</h3>
+	<ul>
+		<li>1N4148 though hole diodes</li>
+		<li>16 Ga Copper wire(solid core)</li>
+		<li>Gateron Yellow Linear Mechanical Switches</li>
+		<li>PBT keycaps</li>
+		<li>recycled copper wire from ethernet cable(non-solid core for connecting to microcontroller)</li>
+		<li>Promicro Atmega32U4 Microcontroller</li>
+		<li>Electrical tape(used on row wire to prevent short circuits)</li>
+		<li>PLA printed frame</li>
+	</ul>
+	<h2>Second version</h2>
+	<img src="images/Screenshot 2026-05-29 at 12.09.55 AM.png" alt="Kicad Design" width="300">
+	<img src="images/Screenshot 2026-05-28 at 11.14.10 PM.png" alt="Kicad Design" width="300">
+	<p>This time I used KiCad to design a PCB. I wanted to make the whole thing more modular so I included hot swap sockets for both
+	switches and the microcontroller</p>
   <script src="script.js"></script>
 </body>
 </html>
