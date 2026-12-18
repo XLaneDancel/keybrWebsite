@@ -1,9 +1,14 @@
-console.log("hello, keyboard.");
-$(function ()
-{
-    $('.img').on('click', function ()
-    {
-        $(this).width(1000);
-    });
+const lightbox = document.getElementById('lightbox');
+const lightboxImg = document.getElementById('lightbox-img');
+
+document.querySelectorAll('.expandable').forEach(img => {
+  img.addEventListener('click', () => {
+    lightboxImg.src = img.src;
+    lightbox.classList.add('active');
+  });
+});
+
+lightbox.addEventListener('click', () => {
+  lightbox.classList.remove('active');
 });
 
